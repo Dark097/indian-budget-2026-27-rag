@@ -1,0 +1,86 @@
+[
+  {
+    "id": "q1",
+    "question": "What is the fiscal deficit target as a percentage of GDP for BE 2026-27?",
+    "expected_doc_id": "fiscal_policy",
+    "expected_keywords": ["4.3"],
+    "in_scope": true
+  },
+  {
+    "id": "q2",
+    "question": "What is the total expenditure in Budget Estimates 2026-27 in crore?",
+    "expected_doc_id": "budget_at_a_glance",
+    "expected_keywords": ["53,47,315", "5347315"],
+    "in_scope": true
+  },
+  {
+    "id": "q3",
+    "question": "What is the total capital expenditure in BE 2026-27?",
+    "expected_doc_id": "budget_at_a_glance",
+    "expected_keywords": ["12,21,821", "1221821"],
+    "in_scope": true
+  },
+  {
+    "id": "q4",
+    "question": "What are the tax rates under section 115BAC of the Income-tax Act?",
+    "expected_doc_id": "tax_memo",
+    "expected_keywords": ["115bac"],
+    "in_scope": true
+  },
+  {
+    "id": "q5",
+    "question": "What is the estimated GDP for FY 2026-27 released by NSO?",
+    "expected_doc_id": "budget_at_a_glance",
+    "expected_keywords": ["393,00,393", "39300393"],
+    "in_scope": true
+  },
+  {
+    "id": "q6",
+    "question": "What is the Debt-to-GDP target mentioned in the FRBM Fiscal Policy Statements?",
+    "expected_doc_id": "fiscal_policy",
+    "expected_keywords": ["60", "debt"],
+    "in_scope": true
+  },
+  {
+    "id": "q7",
+    "question": "What is the Revised Estimate of Fiscal Deficit for 2025-26?",
+    "expected_doc_id": "budget_at_a_glance",
+    "expected_keywords": ["4.4", "1558492", "15.58"],
+    "in_scope": true
+  },
+  {
+    "id": "q8",
+    "question": "What did the Finance Minister announce regarding Yuva Shakti and three kartavya?",
+    "expected_doc_id": "budget_speech",
+    "expected_keywords": ["yuva shakti", "kartavya"],
+    "in_scope": true
+  },
+  {
+    "id": "q9",
+    "question": "What is the effective capital expenditure in BE 2026-27?",
+    "expected_doc_id": "budget_at_a_glance",
+    "expected_keywords": ["17,14,523", "1714523"],
+    "in_scope": true
+  },
+  {
+    "id": "q10",
+    "question": "What are the key announcements for AYUSH in Budget 2026-27?",
+    "expected_doc_id": "budget_speech",
+    "expected_keywords": ["ayush"],
+    "in_scope": true
+  },
+  {
+    "id": "q11",
+    "question": "What is the Revenue Deficit for BE 2026-27?",
+    "expected_doc_id": "budget_at_a_glance",
+    "expected_keywords": ["592344", "5,92,344", "1.5"],
+    "in_scope": true
+  },
+  {
+    "id": "q12",
+    "question": "Who won the 2026 IPL cricket final?",
+    "expected_doc_id": null,
+    "expected_keywords": [],
+    "in_scope": false
+  }
+]

@@ -1,0 +1,7 @@
+# Offline-only ingestion dependencies (NEVER deployed to Render)
+pymupdf>=1.24.0
+pdfplumber>=0.11.0
+fastembed>=0.4.0
+numpy>=1.26.0
+requests>=2.32.0
+python-dotenv>=1.0.1
