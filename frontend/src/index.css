@@ -8,6 +8,7 @@
   --color-muted-foreground: oklch(0.556 0 0);
   --color-border: oklch(0.922 0 0);
   --color-primary: oklch(0.205 0 0);
+  --color-accent: oklch(0.57 0.14 50);
 }
 
 .dark {
@@ -16,9 +17,73 @@
   --color-muted-foreground: oklch(0.708 0 0);
   --color-border: oklch(0.269 0 0);
   --color-primary: oklch(0.985 0 0);
+  --color-accent: oklch(0.75 0.13 60);
 }
 
 body {
   background: var(--color-background);
   color: var(--color-foreground);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes barWave {
+  0%, 100% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(0.55);
+  }
+}
+
+@keyframes shimmerSweep {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.34s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.stagger-1 { animation-delay: 40ms; }
+.stagger-2 { animation-delay: 100ms; }
+.stagger-3 { animation-delay: 160ms; }
+.stagger-4 { animation-delay: 220ms; }
+
+.animate-bar-1 { transform-origin: bottom; animation: barWave 1.1s ease-in-out infinite 0ms; }
+.animate-bar-2 { transform-origin: bottom; animation: barWave 1.1s ease-in-out infinite 160ms; }
+.animate-bar-3 { transform-origin: bottom; animation: barWave 1.1s ease-in-out infinite 320ms; }
+
+.animate-shimmer {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    color-mix(in oklch, var(--color-accent) 14%, transparent) 50%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  animation: shimmerSweep 1.6s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-up,
+  .animate-bar-1,
+  .animate-bar-2,
+  .animate-bar-3,
+  .animate-shimmer {
+    animation: none;
+  }
 }

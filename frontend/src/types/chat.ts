@@ -54,3 +54,11 @@ export interface ChatMessage {
   fallbackUsed?: boolean
   status?: ChatResponse["status"]
 }
+
+export interface Conversation {
+  id: string
+  title: string
+  messages: ChatMessage[]
+  docFilter: DocFilter
+  updatedAt: number
+}
